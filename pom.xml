@@ -21,7 +21,7 @@
         <build-helper-maven-plugin.version>3.6.0</build-helper-maven-plugin.version>
         <jib-maven-plugin.version>3.4.4</jib-maven-plugin.version>
 
-        <spring.boot.version>4.0.9</spring.boot.version>
+        <spring.boot.version>4.2.1</spring.boot.version>
         <cucumber.version>7.20.1</cucumber.version>
         <mapstruct.version>1.6.3</mapstruct.version>
         <avro.version>1.12.1</avro.version>
@@ -31,7 +31,7 @@
         <private-api-sdk-java.version>6.0.23</private-api-sdk-java.version>
         <api-sdk-java.version>6.6.23</api-sdk-java.version>
 
-        <ch-boms.version>0.1.40</ch-boms.version>
+        <ch-boms.version>0.1.46</ch-boms.version>
 
     </properties>
 
